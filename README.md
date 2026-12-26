@@ -1,11 +1,11 @@
 <div align="center">
 
-<a href="https://sarinsana12.wixsite.com/website"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=540&height=60&lines=Hi+there+%F0%9F%91%8B+I'm+Sanah;AI+Engineer+%40+H2+Analytics;MDSAI+%40+UWaterloo+%C2%B7+4.0+CGPA;Software+%C3%97+Machine+Learning" alt="Hi there, I'm Sanah" /></a>
+<a href="https://sanasarin.github.io/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=540&height=60&lines=Hi+there+%F0%9F%91%8B+I'm+Sanah;AI+Engineer+%40+H2+Analytics;MDSAI+%40+UWaterloo+%C2%B7+4.0+CGPA;Software+%C3%97+Machine+Learning" alt="Hi there, I'm Sanah" /></a>
 
 Building AI systems and full-stack software, end to end.
 
 <a href="https://www.linkedin.com/in/sana-sarin-b7a5751a8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0id2hpdGUiLz48dGV4dCB4PSI0LjUiIHk9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE1IiBmaWxsPSIjMEE2NkMyIj5pbjwvdGV4dD48L3N2Zz4=" alt="LinkedIn" /></a>
-<a href="https://sarinsana12.wixsite.com/website"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://sanasarin.github.io/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
 <br/>
 
